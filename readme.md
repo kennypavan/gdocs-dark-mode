@@ -1,6 +1,20 @@
-# Google Workspace Dark Mode Extension
+# Dark Mode Extension for Google Workspace
 
-A simple Chrome extension that adds dark mode to Google Docs, Sheets, and Slides using color inversion.
+A simple Chrome extension that can be installed locally and adds dark mode to Google Docs, Sheets, and Slides using color inversion. 
+
+
+<table>
+  <tr>
+    <td style="border: none;"><b>Google Docs</b></td>
+    <td style="border: none;"><b>Google Slides</b></td>
+    <td style="border: none;"><b>Google Sheets</b></td>
+  </tr>
+  <tr>
+    <td style="border: none;"><img src="docs.png" height="200px" /></td>
+    <td style="border: none;"><img src="presentation.png" height="200px" /></td>
+    <td style="border: none;"><img src="spreadsheet.png" height="200px" /></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -63,36 +77,12 @@ If you make changes to the code:
 3. Click the **refresh icon** (circular arrow)
 4. Reload any open Google Workspace tabs
 
-## Troubleshooting
-
-**Extension not appearing:**
-- Verify all files are in the same folder
-- Check that `manifest.json` is properly formatted (valid JSON)
-- Ensure Developer mode is enabled
-
-**Dark mode not applying:**
-- Click the extension icon and verify the toggle is on
-- Try refreshing the Google Workspace page
-- Check that the URL matches `docs.google.com/document/*`, `docs.google.com/spreadsheets/*`, or `docs.google.com/presentation/*`
-
-**Images look weird:**
-- This is expected with color inversion - images are re-inverted to appear normal
-- Some complex graphics may have slight color artifacts
-
-
 ## How It Works
 
 The extension uses CSS filters to invert colors:
 - `filter: invert(1) hue-rotate(180deg)` inverts the entire page
 - Images and videos are re-inverted to maintain their original appearance
 - Settings are stored using Chrome's `storage.sync` API
-
-## Customization
-
-You can modify the color inversion in `content.js`:
-- Adjust the inversion amount: `invert(0.9)` for slightly less inversion
-- Change hue rotation: `hue-rotate(180deg)` to different values
-- Add exceptions for specific elements
 
 ## Privacy
 
