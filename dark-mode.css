@@ -1,0 +1,9 @@
+/* Invert everything */
+html {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Un-invert images so they look normal */
+img, video, [style*="background-image"] {
+  filter: invert(1) hue-rotate(180deg);
+}

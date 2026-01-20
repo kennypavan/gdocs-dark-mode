@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Google Docs Dark Mode",
+  "version": "1.0",
+  "description": "Adds dark mode to Google Docs, Presentation, and Spreadsheets",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Toggle Dark Mode"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://docs.google.com/document/*",
+                  "https://docs.google.com/presentation/*",
+                  "https://docs.google.com/spreadsheets/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
